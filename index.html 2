@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Bhoomi ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a0b14 0%, #2d1b2e 50%, #1a0b14 100%);
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Letter Container */
+        .container {
+            max-width: 700px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin: 20px;
+            text-align: center;
+            z-index: 10;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            color: #ff8fa3;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(255, 143, 163, 0.5);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #e0e0e0;
+        }
+
+        .highlight {
+            color: #ff8fa3;
+            font-weight: 600;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-top: 40px;
+            color: #ff8fa3;
+        }
+
+        /* Character Scene */
+        .scene {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            margin-top: 50px;
+            margin-bottom: 50px;
+            position: relative;
+            height: 350px;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        /* Panda Character */
+        .panda-container {
+            position: relative;
+            width: 150px;
+            height: 200px;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        .panda {
+            width: 150px;
+            height: 200px;
+            background: linear-gradient(180deg, #f5f5f5 0%, #e0e0e0 100%);
+            border-radius: 75px 75px 60px 60px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .panda::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 40px;
+            height: 30px;
+            background: #333;
+            border-radius: 50%;
+        }
+
+        .panda::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 30px;
+            background: #333;
+            border-radius: 50%;
+        }
+
+        .panda-face {
+            position: absolute;
+            top: 60px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 60px;
+            background: #fff;
+            border-radius: 50%;
+        }
+
+        .panda-eyes {
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 20px;
+        }
+
+        .panda-eye {
+            width: 15px;
+            height: 15px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .panda-eye.left { left: 0; }
+        .panda-eye.right { right: 0; }
+
+        .panda-nose {
+            position: absolute;
+            top: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 8px;
+            background: #333;
+            border-radius: 50%;
+        }
+
+        .panda-mouth {
+            position: absolute;
+            top: 45px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 10px;
+            border-bottom: 2px solid #333;
+            border-radius: 0 0 10px 10px;
+        }
+
+        .panda-ears {
+            position: absolute;
+            top: -10px;
+            width: 100%;
+        }
+
+        .panda-ear {
+            width: 35px;
+            height: 35px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .panda-ear.left { left: 10px; }
+        .panda-ear.right { right: 10px; }
+
+        /* Teddy Bear Character */
+        .bear-container {
+            position: relative;
+            width: 150px;
+            height: 200px;
+            animation: bounce 2s infinite ease-in-out;
+            animation-delay: 1s;
+        }
+
+        .bear {
+            width: 150px;
+            height: 200px;
+            background: linear-gradient(180deg, #8B4513 0%, #A0522D 100%);
+            border-radius: 75px 75px 60px 60px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .bear-face {
+            position: absolute;
+            top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90px;
+            height: 70px;
+            background: #D2691E;
+            border-radius: 50%;
+        }
+
+        .bear-ears {
+            position: absolute;
+            top: -15px;
+            width: 100%;
+        }
+
+        .bear-ear {
+            width: 35px;
+            height: 35px;
+            background: #8B4513;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .bear-ear.left { left: 10px; }
+        .bear-ear.right { right: 10px; }
+
+        .bear-eyes {
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 20px;
+        }
+
+        .bear-eye {
+            width: 12px;
+            height: 12px;
+            background: #333;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .bear-eye.left { left: 0; }
+        .bear-eye.right { right: 0; }
+
+        .bear-nose {
+            position: absolute;
+            top: 35px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 15px;
+            height: 10px;
+            background: #333;
+            border-radius: 50%;
+        }
+
+        .bear-mouth {
+            position: absolute;
+            top: 48px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 25px;
+            height: 12px;
+            border-bottom: 2px solid #333;
+            border-radius: 0 0 12px 12px;
+        }
+
+        /* Speech Bubbles */
+        .bubble {
+            position: absolute;
+            top: -80px;
+            background: #fff;
+            color: #333;
+            padding: 15px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            opacity: 0;
+            width: 180px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+
+        .bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 12px 12px 0;
+            border-style: solid;
+            border-color: #fff transparent transparent transparent;
+        }
+
+        .panda .bubble {
+            left: -60px;
+            animation: popUp 6s infinite;
+        }
+
+        .bear .bubble {
+            right: -60px;
+            animation: popUp 6s infinite 3s;
+        }
+
+        /* Animations */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes popUp {
+            0%, 30% { opacity: 0; transform: translateY(0) scale(0.9); }
+            40% { opacity: 1; transform: translateY(-10px) scale(1); }
+            70% { opacity: 1; transform: translateY(-10px) scale(1); }
+            80% { opacity: 0; transform: translateY(0) scale(0.9); }
+            100% { opacity: 0; transform: translateY(0) scale(0.9); }
+        }
+
+        /* Heart Animation */
+        .heart {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 60px;
+            color: #ff8fa3;
+            animation: heartbeat 1.5s infinite;
+            z-index: 5;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.2); }
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .container { padding: 20px; }
+            p { font-size: 1rem; }
+            .scene { height: 280px; }
+            .panda-container, .bear-container { width: 120px; height: 160px; }
+            .panda, .bear { width: 120px; height: 160px; }
+            .panda-face, .bear-face { width: 70px; height: 50px; }
+            .bubble { width: 140px; font-size: 12px; }
+            .panda .bubble { left: -40px; }
+            .bear .bubble { right: -40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Dearest Bhoomi</h1>
+
+        <p>
+            I don't think you truly understand what you've become for me. You're not just someone I love, you're my <span class="highlight">safe place</span> in a world that sometimes feels too loud. You're the calm in my chaos, the steady hand when my thoughts start shaking everything inside me.
+        </p>
+
+        <p>
+            I overthink a lot, I create scenarios that don't even exist. I fight battles in my head before anything even happens. But you, you never make me feel crazy for it. You sit with me in those storms, you listen to the same fears again and again, and instead of getting tired, you hold my hand tighter. That kind of patience, that kind of love, is rare. And I'm so lucky it's mine.
+        </p>
+
+        <p>
+            I love how honest you are. You don't just tell me what I want to hear, you tell me what I need to hear. You push me to grow, you challenge me. You make me want to become a better man, not because you ask me to, but because loving you makes me want to level up in every way.
+        </p>
+
+        <p>
+            With you, even the simplest moments feel special—a random late night call, a small argument that turns into understanding. Your random smile. Your soft "it's okay, I'm here". Those little things mean more to me than you'll ever know.
+        </p>
+
+        <p>
+            There's something about your presence that makes my worst days softer and my best days brighter. When I think about my future, I don't see big things first, I see you. Laughing with me. Growing with me. Standing beside me through every phase of life.
+        </p>
+
+        <p>
+            If I ever fail to express how deeply I love you, come back to these words. Read them slowly. Read them twice. And remember, in a world where people change and feelings fade, my love for you isn't temporary.
+        </p>
+
+        <p>
+            You are my peace, my person, my constant, my life. My today, my tomorrow and every quiet moment in between. And no matter what happens, I choose you. Again and again. Every single time.
+        </p>
+
+        <div class="signature">
+            I loveee youuu bhoomii ❤️❤️
+        </div>
+    </div>
+
+    <!-- ANIMATION SCENE -->
+    <div class="scene">
+        <div class="heart">❤️</div>
+        
+        <!-- Panda Character -->
+        <div class="panda-container">
+            <div class="panda">
+                <div class="panda-ears">
+                    <div class="panda-ear left"></div>
+                    <div class="panda-ear right"></div>
+                </div>
+                <div class="panda-face">
+                    <div class="panda-eyes">
+                        <div class="panda-eye left"></div>
+                        <div class="panda-eye right"></div>
+                    </div>
+                    <div class="panda-nose"></div>
+                    <div class="panda-mouth"></div>
+                </div>
+            </div>
+            <div class="bubble">You're my safe place in this loud world</div>
+        </div>
+
+        <!-- Teddy Bear Character -->
+        <div class="bear-container">
+            <div class="bear">
+                <div class="bear-ears">
+                    <div class="bear-ear left"></div>
+                    <div class="bear-ear right"></div>
+                </div>
+                <div class="bear-face">
+                    <div class="bear-eyes">
+                        <div class="bear-eye left"></div>
+                        <div class="bear-eye right"></div>
+                    </div>
+                    
